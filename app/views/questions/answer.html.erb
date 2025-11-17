@@ -1,0 +1,23 @@
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12">
+      <div class="card">
+        <h1 class="mb-4">💬 Stupid Coaching</h1>
+
+        <div class="question-block">
+          <p class="label-text">You:</p>
+          <p class="question-bubble"><%= @question %></p>
+        </div>
+
+        <div class="answer-block">
+          <p class="label-text">Your coach:</p>
+          <p class="answer-bubble"><%= @answer %></p>
+        </div>
+
+        <div class="text-center mt-5">
+          <%= link_to "Ask a new question", ask_path, class: "btn-link" %>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

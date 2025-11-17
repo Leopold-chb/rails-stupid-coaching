@@ -1,0 +1,18 @@
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12">
+      <div class="card">
+        <h1>💬 Stupid Coaching</h1>
+        <p class="subtitle">Ask your coach anything</p>
+
+        <form action="<%= answer_path %>" method="get" data-turbo="false">
+          <div class="mb-4">
+            <label for="question" class="form-label">Your question</label>
+            <input type="text" id="question" name="question" class="form-control" placeholder="What would you like to ask?" autofocus>
+          </div>
+          <input type="submit" value="Ask!" class="btn btn-primary">
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
